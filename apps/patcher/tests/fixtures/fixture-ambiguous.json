@@ -1,0 +1,16 @@
+{
+  "flVersion": "26.1.4.5589",
+  "file": "fake-fl64-ambiguous.exe",
+  "sha256": "e0f8feb3b6b31ee5f085164ad3a3c30d7455464f337aa328b4361561866c3f11",
+  "patches": [
+    {
+      "id": "fixture-nop",
+      "kind": "bytes",
+      "pattern": "DE AD ?? EF",
+      "offsetFromMatch": 2,
+      "orig": "BE EF 11 22",
+      "new": "90 90 90 90",
+      "note": "Тестовый NOP в fixture-байтах; ничего не ломает"
+    }
+  ]
+}

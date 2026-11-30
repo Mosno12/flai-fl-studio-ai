@@ -1,0 +1,17 @@
+{
+  "name": "flai-mod",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/cdp", "apps/probe", "apps/agent"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test:unit": "node --test tests/unit/*.test.mjs tests/contract/*.test.mjs",
+    "probe": "node apps/probe/dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0"
+  }
+}

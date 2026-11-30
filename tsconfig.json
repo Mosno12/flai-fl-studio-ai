@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "lib": ["ES2024"], "module": "ESNext", "moduleResolution": "Bundler",
+    "strict": true, "noUncheckedIndexedAccess": true, "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true, "resolveJsonModule": true, "allowImportingTsExtensions": true, "types": ["node"],
+    "baseUrl": ".", "paths": { "@flai/shared": ["shared/protocol.ts"] }
+  },
+  "include": ["shared", "apps/**/*.ts", "tests/**/*.ts"]
+}

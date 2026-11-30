@@ -1,0 +1,16 @@
+{
+  "flVersion": "26.1.4.5589",
+  "file": "FL64.exe",
+  "sha256": "f106c6dec8dcfd79be3de391dc3e6ee1a8fca0080442496ffe106b1d3b4b29f7",
+  "patches": [
+    {
+      "id": "fl64-probe",
+      "kind": "bytes",
+      "pattern": "3B F7 0F 87 F2 00 00 00 48 8B CE 4C 89 74 24 40",
+      "offsetFromMatch": 0,
+      "orig": "3B F7 0F 87 F2 00 00 00 48 8B CE 4C 89 74 24 40",
+      "new": "3D F7 0F 87 F2 00 00 00 48 8B CE 4C 89 74 24 40",
+      "note": "Безвредный пробный байт: cmp edi -> cmp eax в уникальном месте; только для verify"
+    }
+  ]
+}

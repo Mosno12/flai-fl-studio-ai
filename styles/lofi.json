@@ -1,0 +1,38 @@
+{
+  "id": "lofi",
+  "bpm": [74, 90],
+  "swing": [58, 66],
+  "keys": ["Dm", "Am", "F", "C"],
+  "sections": [["intro", 8], ["verse", 16], ["hook", 16], ["outro", 8]],
+  "drums": {
+    "kick": "laid-back boom-bap",
+    "snare": "ghost+offset",
+    "hats": "8ths+open on 4",
+    "perc": "sparse"
+  },
+  "bass": "warm sub bass, root-follow",
+  "harmony": "dusty warm keys + mellow pad",
+  "mix": {
+    "kick": -7.5,
+    "808": -9.0,
+    "snare": -9.5,
+    "hats": -18.0,
+    "perc": -19.5,
+    "lead": -13.0,
+    "pad": -15.5,
+    "master": -7.0
+  },
+  "chains": {
+    "kick": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "snare": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "hats": ["Fruity Parametric EQ 2"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Delay 3"],
+    "pad": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "master": ["Fruity Compressor", "Fruity Limiter"]
+  },
+  "rules": [
+    "выраженный свинг 58-66% и мягкие снейры с ghost-нотами",
+    "приглушённый верх выше 10-12 кГц для тёплого винтажного звука",
+    "спокойный тёплый баланс без жёсткого перегруза"
+  ]
+}

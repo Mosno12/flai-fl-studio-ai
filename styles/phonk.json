@@ -1,0 +1,38 @@
+{
+  "id": "phonk",
+  "bpm": [125, 140],
+  "swing": [52, 58],
+  "keys": ["Fm", "Cm", "Gm"],
+  "sections": [["intro", 8], ["hook", 16], ["verse", 16], ["hook2", 16], ["outro", 8]],
+  "drums": {
+    "kick": "8ths+rollouts",
+    "snare": "3-2-3",
+    "hats": "double-time+triplets",
+    "perc": "16ths"
+  },
+  "bass": "808 glide, heavy clipped sub",
+  "harmony": "memphis cowbell lead + dark minor drone",
+  "mix": {
+    "kick": -5.0,
+    "808": -6.5,
+    "snare": -8.5,
+    "hats": -15.5,
+    "perc": -16.0,
+    "lead": -10.5,
+    "pad": -19.0,
+    "master": -5.0
+  },
+  "chains": {
+    "kick": ["Fruity Soft Clipper", "Fruity Parametric EQ 2"],
+    "808": ["Fruity Soft Clipper", "Fruity Parametric EQ 2"],
+    "snare": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "hats": ["Fruity Parametric EQ 2"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "master": ["Fruity Soft Clipper", "Fruity Limiter"]
+  },
+  "rules": [
+    "жёсткий мемфис-каубелл или мрачный лид в миноре",
+    "перегруженный 808 через Soft Clipper в паре с пробивным киком",
+    "плотная перкуссия на 16-х с лоу-фай характером"
+  ]
+}

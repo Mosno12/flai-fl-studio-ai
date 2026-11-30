@@ -1,0 +1,8 @@
+# Unknowns / next actions (no guessing as fact)
+
+1. **Deny predicate location.** `PySys_AddAuditHook` is registered with a Python callable resolved from the session `__main__` (see docs/IDA.md §1); no `socket.*`/`_thread.*`/`os.mkdir` literals exist in FLEngine_x64.dll, so the allow/deny predicate is Python-side. `patches/sandbox.json` therefore disables the hook for MCP sessions instead of filtering events.
+   Next: run FL with the Gopher panel, `Runtime.evaluate` -> `run_piano_roll_script` with a probe that catches the audit event list (blocked because subinterpreter has no `_ctypes`), or attach x64dbg to FL64 and breakpoint `PySys_AddAuditHook` in `python312.dll` (0x1801AE8A8, base relocated) on a `tools/call`; dump `[interp+0x41358]` container to recover the hook object/code and its source file.
+2. **Batch vs per-call hook.** Registration happens per `tools/call` (`sub_DA2950` calls `sub_843910` with the tool function); it is unproven whether the same object stays installed between calls. Next: breakpoint, call two tools, compare.
+3. **`render` / `save-as`.** No native registry entry found; only UI/render form strings. Next: enumerate Gopher/Python tools not in `__main__` (call `MCPTools='1'` catalog vs `dir(__main__)` via the probe above) and search `System/Tools/MCP/MCPTools.pyc` names (`co_names` already enumerated, absent).
+4. **OnIdle state combination.** Gate flags were read statically; whether `[302]` stays 1 in the MCP subinterpreter was not observed live. Patch is safe for the NULL case (bit 0x2000 still checked) but not runtime-tested inside FL.
+5. **Patterns verified only against this exact build** (sha256 gate) — re-verify after any FL update.

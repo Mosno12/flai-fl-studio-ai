@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FLAI UI — статичный превью-стенд</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="preview">
+    <h1>FLAI injection UI — превью</h1>
+    <p>
+      Стенд без агента: подставлены <code>window.__FLAI_CFG</code>, фейковые <code>fetch</code> и
+      <code>EventSource</code>. Темы переключаются системной настройкой. Панель справа живёт в closed shadow DOM.
+    </p>
+    <div class="tools">
+      <button id="drop" type="button">Оборвать SSE</button>
+      <button id="agent" type="button" aria-pressed="false">Агент упал</button>
+      <button id="auth" type="button" aria-pressed="false">401 / токен</button>
+      <button id="burst" type="button">Ещё события</button>
+      <button id="reset" type="button">Сбросить ленту</button>
+    </div>
+    <div class="mock">
+      Проверка вручную:
+      <ul>
+        <li><code>Ctrl+Alt+G</code> — фокус в поле;</li>
+        <li><code>/</code> — меню команд, стрелки и Tab;</li>
+        <li>Enter — отправить, Shift+Enter — перенос строки;</li>
+        <li>Approve / Правка / JSON-переключатели в карточках.</li>
+      </ul>
+      Для превью нужен собранный <code>dist/ui.js</code>.
+    </div>
+  </div>
+
+  <script>
+    window.__FLAI_CFG = { port: 47821, token: 'preview-token', version: '24.2.1' };
+    const state = { auth: false, agentDown: false };
+
+    const json = (body, status = 200) =>
+      new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
+
+    class FakeEventSource {
+      constructor(url) {
+        this.url = url;
+        this.readyState = 0;
+        this.onopen = null;
+        this.onmessage = null;
+        this.onerror = null;
+        FakeEventSource.last = this;
+        setTimeout(() => {
+          this.readyState = 1;
+          if (this.onopen) this.onopen({ type: 'open' });
+        }, 60);
+      }
+      close() {
+        this.readyState = 2;
+        if (FakeEventSource.last === this) FakeEventSource.last = null;
+      }
+      emit(type, payload = {}) {
+        if (this.readyState === 1 && this.onmessage) {
+          this.onmessage({ data: JSON.stringify({ type, ...payload }) });
+        }
+      }
+    }
+    window.EventSource = FakeEventSource;
+
+    const plan = (prompt) => ({
+      id: 'p-demo',
+      prompt,
+      styleId: 'trap_dark',
+      seed: 1337,
+      createdAt: new Date().toISOString(),
+      items: [
+        { id: 'i1', title: 'Прочитать темп проекта', tool: 'get_tempo', args: {}, destructive: false, status: 'pending' },
+        { id: 'i2', title: 'Добавить канал 808', tool: 'add_channel', args: { name: '808' }, destructive: false, status: 'pending' },
+        { id: 'i3', title: 'Сбросить микшер', tool: 'reset_mixer_tracks', args: { keep_master: true }, destructive: true, status: 'pending' },
+      ],
+    });
+
+    function streamDemo(text) {
+      const es = FakeEventSource.last;
+      if (!es) return;
+      setTimeout(() => es.emit('token', { text: `Разбираю «${text}». ` }), 250);
+      setTimeout(() => es.emit('token', { text: 'Проверяю проект и собираю план.' }), 650);
+      setTimeout(() => es.emit('plan', { plan: plan(text) }), 1050);
+      setTimeout(() => es.emit('tool', { itemId: 'i1', status: 'running' }), 1500);
+      setTimeout(() => es.emit('tool', { itemId: 'i1', status: 'done', text: '140 BPM' }), 1950);
+      setTimeout(() => es.emit('notice', { text: 'План готов к проверке.' }), 2250);
+      setTimeout(() => es.emit('done', {}), 2450);
+    }
+
+    window.fetch = async (url, init = {}) => {
+      const { pathname } = new URL(String(url));
+      if (state.agentDown) throw new TypeError('agent down');
+      if (pathname === '/health') {
+        if (state.auth) return json({ error: 'unauthorized' }, 401);
+        return json({ ok: true, version: '0.1.0', bridge: { state: 'ready', flVersion: '24.2.1', tempo: 140, project: 'demo_project' } });
+      }
+      if (state.auth && pathname !== '/events') return json({ error: 'unauthorized' }, 401);
+      if (pathname === '/chat') {
+        const body = JSON.parse(init.body || '{}');
+        streamDemo(body.text || '…');
+        return json({ planId: 'p-demo' });
+      }
+      if (pathname === '/undo') {
+        const es = FakeEventSource.last;
+        setTimeout(() => es && es.emit('notice', { text: 'Откат выполнен (демо).' }), 350);
+        return json({ ok: true });
+      }
+      if (pathname.endsWith('/approve')) {
+        const es = FakeEventSource.last;
+        ['i1', 'i2'].forEach((itemId, index) => {
+          setTimeout(() => es && es.emit('tool', { itemId, status: 'running' }), 300 + index * 700);
+          setTimeout(() => es && es.emit('tool', { itemId, status: 'done', text: index ? '+ 808' : '140 BPM' }), 700 + index * 700);
+        });
+        setTimeout(() => es && es.emit('done', {}), 1800);
+        return json({ ok: true });
+      }
+      if (pathname.endsWith('/reject')) return json({ ok: true });
+      if (pathname.includes('/items/')) return json({ ok: true });
+      return json({ ok: true });
+    };
+
+    document.getElementById('drop').addEventListener('click', () => {
+      const es = FakeEventSource.last;
+      if (!es) return;
+      es.close();
+      FakeEventSource.last = null;
+      if (es.onerror) es.onerror({ type: 'error' });
+    });
+    const agentBtn = document.getElementById('agent');
+    agentBtn.addEventListener('click', () => {
+      state.agentDown = !state.agentDown;
+      agentBtn.setAttribute('aria-pressed', String(state.agentDown));
+      agentBtn.textContent = state.agentDown ? 'Агент снова жив' : 'Агент упал';
+    });
+    const authBtn = document.getElementById('auth');
+    authBtn.addEventListener('click', () => {
+      state.auth = !state.auth;
+      authBtn.setAttribute('aria-pressed', String(state.auth));
+      authBtn.textContent = state.auth ? 'Вернуть токен' : '401 / токен';
+      if (!state.auth) window.dispatchEvent(new Event('flai-token-restored'));
+    });
+    document.getElementById('burst').addEventListener('click', () => streamDemo('ещё один прогон'));
+    document.getElementById('reset').addEventListener('click', () => {
+      const host = document.getElementById('flai-root');
+      if (host) host.remove();
+      location.reload();
+    });
+  </script>
+  <script src="dist/ui.js"></script>
+</body>
+</html>

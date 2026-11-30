@@ -1,0 +1,39 @@
+{
+  "id": "boom_bap",
+  "bpm": [86, 96],
+  "swing": [54, 62],
+  "keys": ["C", "D", "F"],
+  "sections": [["intro", 4], ["verse", 16], ["hook", 8], ["verse2", 16], ["hook2", 8], ["outro", 4]],
+  "drums": {
+    "kick": "boom-bap 1+3, syncopated",
+    "snare": "3-2-3 + ghost",
+    "hats": "8ths, open on 4",
+    "perc": "sparse"
+  },
+  "bass": "upright root-follow, walkups on turnarounds",
+  "harmony": "dusty minor, Rhodes pad, no 7ths",
+  "mix": {
+    "kick": -7.0,
+    "808": -9.0,
+    "snare": -8.0,
+    "hats": -17.0,
+    "perc": -19.0,
+    "lead": -13.0,
+    "pad": -17.0,
+    "master": -7.0
+  },
+  "chains": {
+    "kick": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "snare": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "bass": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Delay 3"],
+    "pad": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "master": ["Fruity Limiter"]
+  },
+  "rules": [
+    "не более 2 мелодических элементов одновременно",
+    "снейр с гост-нотами ниже 60 velocity",
+    "лёгкий свинг на хэтах",
+    "без сайдчейна на басу"
+  ]
+}

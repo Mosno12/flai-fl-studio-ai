@@ -1,0 +1,38 @@
+{
+  "id": "techno",
+  "bpm": [128, 138],
+  "swing": [51, 54],
+  "keys": ["Am", "Fm", "Cm", "Dm"],
+  "sections": [["intro", 8], ["verse", 16], ["hook", 16], ["verse2", 16], ["outro", 8]],
+  "drums": {
+    "kick": "4-on-the-floor+rumble",
+    "snare": "clap on 2 and 4",
+    "hats": "16ths+offbeat open",
+    "perc": "16ths"
+  },
+  "bass": "driving dark sub bass, offbeat pulse",
+  "harmony": "hypnotic minor synth stab + dark atmosphere pad",
+  "mix": {
+    "kick": -5.0,
+    "808": -7.0,
+    "snare": -10.0,
+    "hats": -14.5,
+    "perc": -15.5,
+    "lead": -12.0,
+    "pad": -17.0,
+    "master": -5.5
+  },
+  "chains": {
+    "kick": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "808": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "hats": ["Fruity Parametric EQ 2"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Delay 3", "Fruity Reverb 2"],
+    "pad": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "master": ["Fruity Limiter"]
+  },
+  "rules": [
+    "прямая мощная бочка и гипнотические 16-е хэты/перкуссия",
+    "плотный сайдчейн баса от бочки",
+    "минимум мелодических элементов, упор на грув и текстуру"
+  ]
+}

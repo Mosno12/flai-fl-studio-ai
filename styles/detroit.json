@@ -1,0 +1,37 @@
+{
+  "id": "detroit",
+  "bpm": [185, 205],
+  "swing": [52, 56],
+  "keys": ["Cm", "Gm", "Fm", "Am"],
+  "sections": [["intro", 8], ["verse", 16], ["hook", 16], ["verse2", 16], ["outro", 8]],
+  "drums": {
+    "kick": "fast bounce+rollouts",
+    "snare": "3-2-3+offset",
+    "hats": "8ths+open on 4",
+    "perc": "sparse"
+  },
+  "bass": "808 punchy, fast bouncy root-follow",
+  "harmony": "staccato dark piano/bell lead + minimal pad",
+  "mix": {
+    "kick": -6.0,
+    "808": -7.0,
+    "snare": -8.5,
+    "hats": -16.0,
+    "perc": -17.0,
+    "lead": -11.0,
+    "pad": -20.0,
+    "master": -5.5
+  },
+  "chains": {
+    "kick": ["Fruity Soft Clipper", "Fruity Parametric EQ 2"],
+    "808": ["Fruity Soft Clipper", "Fruity Parametric EQ 2"],
+    "snare": ["Fruity Parametric EQ 2"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Delay 3"],
+    "master": ["Fruity Limiter"]
+  },
+  "rules": [
+    "быстрый темп 185-205 BPM, отрывистое минорное пианино или колокольчик",
+    "сухой плотный снейр и синкопированный 808",
+    "минимум длинных хвостов реверба, чтобы сохранить скорость грува"
+  ]
+}

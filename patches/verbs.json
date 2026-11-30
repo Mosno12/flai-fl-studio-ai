@@ -1,0 +1,577 @@
+{
+ "flVersion": "26.1.4.5589",
+ "file": "refs/FLEngine_x64.dll",
+ "sha256": "d20a6ee574b10f6fe122eefacb3a64353d655ebcdee9e2b8b6a2af9d40abd8c3",
+ "dispatcher": {
+  "jsonRpcCallSite": "0x9A2EC1 (sub_9A2950)",
+  "toolLookup": "0x9A2E23 -> sub_843C00 getattr(__main__, params.name) -> PySys_AddAuditHook second arg",
+  "catalogSource": "__main__ namespace populated from System/Tools/MCP/MCPTools.pyc"
+ },
+ "counts": {
+  "nativeVerbStrings": 388,
+  "catalogWrapped": 56,
+  "hiddenListed": 14
+ },
+ "verbs": [
+  {
+   "name": "addChannel",
+   "address": "0x9A1F0B",
+   "fileOffset": "0x9A130B",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A130B; called by catalog wrapper"
+  },
+  {
+   "name": "addEffect",
+   "address": "0x9A1F46",
+   "fileOffset": "0x9A1346",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A1346; called by catalog wrapper"
+  },
+  {
+   "name": "automateEvent",
+   "address": "0x96A812",
+   "fileOffset": "0x969C12",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp mixer registry string at file 0x969C12; absent from 48-tool catalog"
+  },
+  {
+   "name": "channelCount",
+   "address": "0x963E08",
+   "fileOffset": "0x963208",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963208; called by catalog wrapper"
+  },
+  {
+   "name": "copy",
+   "address": "0x975566",
+   "fileOffset": "0x974966",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp ui registry string at file 0x974966; absent from 48-tool catalog"
+  },
+  {
+   "name": "cut",
+   "address": "0x97555E",
+   "fileOffset": "0x97495E",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp ui registry string at file 0x97495E; absent from 48-tool catalog"
+  },
+  {
+   "name": "delete",
+   "address": "0x97558A",
+   "fileOffset": "0x97498A",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp ui registry string at file 0x97498A; absent from 48-tool catalog"
+  },
+  {
+   "name": "deselectAll",
+   "address": "0x95E8EB",
+   "fileOffset": "0x95DCEB",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DCEB; called by catalog wrapper"
+  },
+  {
+   "name": "focusEditor",
+   "address": "0x9642F0",
+   "fileOffset": "0x9636F0",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x9636F0; called by catalog wrapper"
+  },
+  {
+   "name": "getBrowserNames",
+   "address": "0x9A1F24",
+   "fileOffset": "0x9A1324",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A1324; called by catalog wrapper"
+  },
+  {
+   "name": "getChannelName",
+   "address": "0x963E28",
+   "fileOffset": "0x963228",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963228; called by catalog wrapper"
+  },
+  {
+   "name": "getChannelPan",
+   "address": "0x963F8B",
+   "fileOffset": "0x96338B",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x96338B; called by catalog wrapper"
+  },
+  {
+   "name": "getChannelVolume",
+   "address": "0x963F43",
+   "fileOffset": "0x963343",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963343; called by catalog wrapper"
+  },
+  {
+   "name": "getCurrentTempo",
+   "address": "0x96A8FD",
+   "fileOffset": "0x969CFD",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969CFD; called by catalog wrapper"
+  },
+  {
+   "name": "getHighlightNames",
+   "address": "0x9A1F34",
+   "fileOffset": "0x9A1334",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A1334; called by catalog wrapper"
+  },
+  {
+   "name": "getParamCount",
+   "address": "0x987585",
+   "fileOffset": "0x986985",
+   "abi": "Delphi published method (native module plugins), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp plugins registry string at file 0x986985; called by catalog wrapper"
+  },
+  {
+   "name": "getParamName",
+   "address": "0x9875AE",
+   "fileOffset": "0x9869AE",
+   "abi": "Delphi published method (native module plugins), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp plugins registry string at file 0x9869AE; called by catalog wrapper"
+  },
+  {
+   "name": "getParamValue",
+   "address": "0x9875D5",
+   "fileOffset": "0x9869D5",
+   "abi": "Delphi published method (native module plugins), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp plugins registry string at file 0x9869D5; called by catalog wrapper"
+  },
+  {
+   "name": "getParamValueString",
+   "address": "0x9875FE",
+   "fileOffset": "0x9869FE",
+   "abi": "Delphi published method (native module plugins), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp plugins registry string at file 0x9869FE; called by catalog wrapper"
+  },
+  {
+   "name": "getPluginName",
+   "address": "0x987567",
+   "fileOffset": "0x986967",
+   "abi": "Delphi published method (native module plugins), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp plugins registry string at file 0x986967; called by catalog wrapper"
+  },
+  {
+   "name": "getRouteSendActive",
+   "address": "0x96A6E2",
+   "fileOffset": "0x969AE2",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969AE2; called by catalog wrapper"
+  },
+  {
+   "name": "getRouteToLevel",
+   "address": "0x96A6BF",
+   "fileOffset": "0x969ABF",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969ABF; called by catalog wrapper"
+  },
+  {
+   "name": "getTargetFxTrack",
+   "address": "0x96413D",
+   "fileOffset": "0x96353D",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x96353D; called by catalog wrapper"
+  },
+  {
+   "name": "getTrackName",
+   "address": "0x95E731",
+   "fileOffset": "0x95DB31",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DB31; called by catalog wrapper"
+  },
+  {
+   "name": "getTrackPan",
+   "address": "0x96A4B1",
+   "fileOffset": "0x9698B1",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x9698B1; called by catalog wrapper"
+  },
+  {
+   "name": "getTrackVolume",
+   "address": "0x96A471",
+   "fileOffset": "0x969871",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969871; called by catalog wrapper"
+  },
+  {
+   "name": "getVisible",
+   "address": "0x9757E2",
+   "fileOffset": "0x974BE2",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ui registry string at file 0x974BE2; called by catalog wrapper"
+  },
+  {
+   "name": "hideWindow",
+   "address": "0x97581B",
+   "fileOffset": "0x974C1B",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ui registry string at file 0x974C1B; called by catalog wrapper"
+  },
+  {
+   "name": "insert",
+   "address": "0x97557C",
+   "fileOffset": "0x97497C",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp ui registry string at file 0x97497C; absent from 48-tool catalog"
+  },
+  {
+   "name": "isChannelSelected",
+   "address": "0x96402B",
+   "fileOffset": "0x96342B",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x96342B; called by catalog wrapper"
+  },
+  {
+   "name": "isTrackSelected",
+   "address": "0x95E881",
+   "fileOffset": "0x95DC81",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DC81; called by catalog wrapper"
+  },
+  {
+   "name": "isValid",
+   "address": "0x98754B",
+   "fileOffset": "0x98694B",
+   "abi": "Delphi published method (native module plugins), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp plugins registry string at file 0x98694B; called by catalog wrapper"
+  },
+  {
+   "name": "movePattern",
+   "address": "0x96D4EF",
+   "fileOffset": "0x96C8EF",
+   "abi": "Delphi published method (native module patterns), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp patterns registry string at file 0x96C8EF; absent from 48-tool catalog"
+  },
+  {
+   "name": "muteChannel",
+   "address": "0x963ED2",
+   "fileOffset": "0x9632D2",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x9632D2; called by catalog wrapper"
+  },
+  {
+   "name": "muteTrack",
+   "address": "0x95E7C7",
+   "fileOffset": "0x95DBC7",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DBC7; called by catalog wrapper"
+  },
+  {
+   "name": "paste",
+   "address": "0x975570",
+   "fileOffset": "0x974970",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp ui registry string at file 0x974970; absent from 48-tool catalog"
+  },
+  {
+   "name": "quickQuantize",
+   "address": "0x964459",
+   "fileOffset": "0x963859",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963859; called by catalog wrapper"
+  },
+  {
+   "name": "refreshLiveClips",
+   "address": "0x95EAFF",
+   "fileOffset": "0x95DEFF",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp playlist registry string at file 0x95DEFF; absent from 48-tool catalog"
+  },
+  {
+   "name": "removeChannel",
+   "address": "0x9A1F16",
+   "fileOffset": "0x9A1316",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A1316; called by catalog wrapper"
+  },
+  {
+   "name": "restoreUndo",
+   "address": "0x970527",
+   "fileOffset": "0x96F927",
+   "abi": "Delphi published method (native module general), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp general registry string at file 0x96F927; absent from 48-tool catalog"
+  },
+  {
+   "name": "runPRScript",
+   "address": "0x9A1EFF",
+   "fileOffset": "0x9A12FF",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A12FF; called by catalog wrapper"
+  },
+  {
+   "name": "saveUndo",
+   "address": "0x97065F",
+   "fileOffset": "0x96FA5F",
+   "abi": "Delphi published method (native module general), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp general registry string at file 0x96FA5F; absent from 48-tool catalog"
+  },
+  {
+   "name": "selectChannel",
+   "address": "0x964058",
+   "fileOffset": "0x963458",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963458; called by catalog wrapper"
+  },
+  {
+   "name": "setChannelColor",
+   "address": "0x963E8A",
+   "fileOffset": "0x96328A",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x96328A; called by catalog wrapper"
+  },
+  {
+   "name": "setChannelName",
+   "address": "0x963E48",
+   "fileOffset": "0x963248",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963248; called by catalog wrapper"
+  },
+  {
+   "name": "setChannelPan",
+   "address": "0x963FA9",
+   "fileOffset": "0x9633A9",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x9633A9; called by catalog wrapper"
+  },
+  {
+   "name": "setChannelVolume",
+   "address": "0x963F67",
+   "fileOffset": "0x963367",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963367; called by catalog wrapper"
+  },
+  {
+   "name": "setCurrentTempo",
+   "address": "0x96A91F",
+   "fileOffset": "0x969D1F",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969D1F; called by catalog wrapper"
+  },
+  {
+   "name": "setGridBit",
+   "address": "0x964205",
+   "fileOffset": "0x963605",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x963605; called by catalog wrapper"
+  },
+  {
+   "name": "setParamValue",
+   "address": "0x987634",
+   "fileOffset": "0x986A34",
+   "abi": "Delphi published method (native module plugins), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp plugins registry string at file 0x986A34; called by catalog wrapper"
+  },
+  {
+   "name": "setRouteTo",
+   "address": "0x96A684",
+   "fileOffset": "0x969A84",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969A84; called by catalog wrapper"
+  },
+  {
+   "name": "setRouteToLevel",
+   "address": "0x96A69C",
+   "fileOffset": "0x969A9C",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969A9C; called by catalog wrapper"
+  },
+  {
+   "name": "setTargetFxTrack",
+   "address": "0x96416A",
+   "fileOffset": "0x96356A",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x96356A; called by catalog wrapper"
+  },
+  {
+   "name": "setTrackColor",
+   "address": "0x95E787",
+   "fileOffset": "0x95DB87",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DB87; called by catalog wrapper"
+  },
+  {
+   "name": "setTrackName",
+   "address": "0x95E74D",
+   "fileOffset": "0x95DB4D",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DB4D; called by catalog wrapper"
+  },
+  {
+   "name": "setTrackPan",
+   "address": "0x96A4CB",
+   "fileOffset": "0x9698CB",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x9698CB; called by catalog wrapper"
+  },
+  {
+   "name": "setTrackVolume",
+   "address": "0x96A491",
+   "fileOffset": "0x969891",
+   "abi": "Delphi published method (native module mixer), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp mixer registry string at file 0x969891; called by catalog wrapper"
+  },
+  {
+   "name": "showEditor",
+   "address": "0x9642D0",
+   "fileOffset": "0x9636D0",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x9636D0; called by catalog wrapper"
+  },
+  {
+   "name": "showHighlight",
+   "address": "0x9A1ECE",
+   "fileOffset": "0x9A12CE",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A12CE; called by catalog wrapper"
+  },
+  {
+   "name": "showWindow",
+   "address": "0x975804",
+   "fileOffset": "0x974C04",
+   "abi": "Delphi published method (native module ui), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ui registry string at file 0x974C04; called by catalog wrapper"
+  },
+  {
+   "name": "soloChannel",
+   "address": "0x963F1D",
+   "fileOffset": "0x96331D",
+   "abi": "Delphi published method (native module channels), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp channels registry string at file 0x96331D; called by catalog wrapper"
+  },
+  {
+   "name": "soloTrack",
+   "address": "0x95E85F",
+   "fileOffset": "0x95DC5F",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DC5F; called by catalog wrapper"
+  },
+  {
+   "name": "start",
+   "address": "0x96EA53",
+   "fileOffset": "0x96DE53",
+   "abi": "Delphi published method (native module transport), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp transport registry string at file 0x96DE53; called by catalog wrapper"
+  },
+  {
+   "name": "stop",
+   "address": "0x96EA68",
+   "fileOffset": "0x96DE68",
+   "abi": "Delphi published method (native module transport), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp transport registry string at file 0x96DE68; called by catalog wrapper"
+  },
+  {
+   "name": "storePRScript",
+   "address": "0x9A1EF1",
+   "fileOffset": "0x9A12F1",
+   "abi": "Delphi published method (native module ilmcp), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp ilmcp registry string at file 0x9A12F1; called by catalog wrapper"
+  },
+  {
+   "name": "trackCount",
+   "address": "0x95E716",
+   "fileOffset": "0x95DB16",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "stable",
+   "evidence": "ilmcp playlist registry string at file 0x95DB16; called by catalog wrapper"
+  },
+  {
+   "name": "triggerLiveClip",
+   "address": "0x95EADC",
+   "fileOffset": "0x95DEDC",
+   "abi": "Delphi published method (native module playlist), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp playlist registry string at file 0x95DEDC; absent from 48-tool catalog"
+  },
+  {
+   "name": "undo",
+   "address": "0x970485",
+   "fileOffset": "0x96F885",
+   "abi": "Delphi published method (native module general), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp general registry string at file 0x96F885; absent from 48-tool catalog"
+  },
+  {
+   "name": "undoDown",
+   "address": "0x9704D7",
+   "fileOffset": "0x96F8D7",
+   "abi": "Delphi published method (native module general), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp general registry string at file 0x96F8D7; absent from 48-tool catalog"
+  },
+  {
+   "name": "undoUp",
+   "address": "0x9704B7",
+   "fileOffset": "0x96F8B7",
+   "abi": "Delphi published method (native module general), x64 MS ABI, rcx/rdx/r8/r9 args",
+   "stability": "experimental/hidden",
+   "evidence": "ilmcp general registry string at file 0x96F8B7; absent from 48-tool catalog"
+  }
+ ]
+}

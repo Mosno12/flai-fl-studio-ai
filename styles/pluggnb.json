@@ -1,0 +1,39 @@
+{
+  "id": "pluggnb",
+  "bpm": [130, 145],
+  "swing": [54, 60],
+  "keys": ["Dm", "Am", "Em", "Cm"],
+  "sections": [["intro", 8], ["verse", 16], ["hook", 16], ["verse2", 16], ["outro", 8]],
+  "drums": {
+    "kick": "bounce+sparse",
+    "snare": "clap+ghost",
+    "hats": "8ths+open on 4",
+    "perc": "sparse"
+  },
+  "bass": "808 clean sub, bouncy root-follow",
+  "harmony": "lush R&B chords, Rhodes/bell lead + airy pad",
+  "mix": {
+    "kick": -7.0,
+    "808": -8.0,
+    "snare": -9.5,
+    "hats": -16.5,
+    "perc": -18.5,
+    "lead": -11.5,
+    "pad": -15.0,
+    "master": -6.0
+  },
+  "chains": {
+    "kick": ["Fruity Parametric EQ 2"],
+    "808": ["Fruity Parametric EQ 2"],
+    "snare": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "hats": ["Fruity Parametric EQ 2"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Delay 3", "Fruity Reverb 2"],
+    "pad": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "master": ["Fruity Limiter"]
+  },
+  "rules": [
+    "воздушные R&B/джазовые пэды и мягкий лид с ревербом",
+    "чистый упругий 808 без лишнего перегруза",
+    "лёгкий свинг и редкая перкуссия для кача"
+  ]
+}

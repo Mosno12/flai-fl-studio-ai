@@ -1,0 +1,16 @@
+node_modules/
+.env
+dist/
+apps/*/dist/
+inject/ui/dist/
+target/
+**/target/
+*.orig
+*.tmp
+*.zip
+refs/
+tmp/
+work/
+c/
+fl-mcp-ext/MCPTools.pyc
+fl-mcp-ext/_flai_native.pyd

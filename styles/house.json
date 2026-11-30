@@ -1,0 +1,39 @@
+{
+  "id": "house",
+  "bpm": [120, 128],
+  "swing": [51, 55],
+  "keys": ["A", "F#", "C#"],
+  "sections": [["intro", 8], ["verse", 16], ["hook", 16], ["break", 8], ["hook2", 16], ["outro", 8]],
+  "drums": {
+    "kick": "4-on-floor 8ths",
+    "snare": "3-2-3 clap",
+    "hats": "double-time+triplets",
+    "perc": "shaker 16ths"
+  },
+  "bass": "offbeat pluck root-follow, no glide",
+  "harmony": "minor 7 pads, pluck lead in hooks",
+  "mix": {
+    "kick": -6.5,
+    "808": -10.0,
+    "snare": -9.5,
+    "hats": -15.0,
+    "perc": -17.0,
+    "lead": -11.0,
+    "pad": -16.0,
+    "master": -6.0
+  },
+  "chains": {
+    "kick": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "bass": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "hats": ["Fruity Parametric EQ 2"],
+    "pad": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Delay 3"],
+    "master": ["Fruity Limiter"]
+  },
+  "rules": [
+    "не более 2 мелодических элементов одновременно",
+    "кик ровно на каждую четверть",
+    "бас строго на офбитах",
+    "реверб только на пэде и лиде"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "drill",
+  "bpm": [138, 148],
+  "swing": [52, 60],
+  "keys": ["F", "G#", "B"],
+  "sections": [["intro", 8], ["verse", 16], ["hook", 16], ["verse2", 16], ["hook2", 16], ["outro", 8]],
+  "drums": {
+    "kick": "sliding 8ths+triplet rollouts",
+    "snare": "3-2-3 offset",
+    "hats": "double-time+triplets",
+    "perc": "sparse"
+  },
+  "bass": "808 glide, root-follow, slide on 3",
+  "harmony": "harmonic minor, dark bell lead + pad",
+  "mix": {
+    "kick": -6.0,
+    "808": -7.0,
+    "snare": -9.5,
+    "hats": -16.5,
+    "perc": -18.5,
+    "lead": -12.5,
+    "pad": -18.0,
+    "master": -6.0
+  },
+  "chains": {
+    "kick": ["Fruity Parametric EQ 2", "Fruity Compressor"],
+    "808": ["Fruity Soft Clipper", "Fruity Parametric EQ 2"],
+    "snare": ["Fruity Parametric EQ 2"],
+    "hats": ["Fruity Parametric EQ 2"],
+    "lead": ["Fruity Parametric EQ 2", "Fruity Delay 3"],
+    "pad": ["Fruity Parametric EQ 2", "Fruity Reverb 2"],
+    "master": ["Fruity Limiter"]
+  },
+  "rules": [
+    "не более 2 мелодических элементов одновременно",
+    "808 в унисон с киком по сетке",
+    "без реверба на 808",
+    "снейр смещён на слабую долю"
+  ]
+}

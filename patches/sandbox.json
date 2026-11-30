@@ -1,0 +1,17 @@
+{
+ "flVersion": "26.1.4.5589",
+ "file": "QuickFontCache_x64.dll",
+ "sha256": "49603eaa3111fa47e11404a93d41236a7b84e188fe0bf6740af7a7011137ff13",
+ "patches": [
+  {
+   "id": "sandbox-allow-all-audit",
+   "kind": "bytes",
+   "pattern": "06 00 00 00 e8 5b 63 e7 ff 8b 85 dc 00 00 00",
+   "offsetFromMatch": 0,
+   "orig": "06 00 00 00 e8 5b 63 e7 ff 8b 85 dc 00 00 00",
+   "new": "06 00 00 00 e8 5b 63 e7 ff 33 c0 90 90 90 90",
+   "note": "Аудит-хук песочницы QuickFontCache (Py_AuditHookFunction, RVA 0x1996A0): в эпилоге возврат -1 заменён на 0, все события разрешены (socket/thread/open). Остальные проверки хука выполняются. Откат: вернуть ff ff ff ff по смещению 0x199DBB."
+  }
+ ],
+ "scope": "Аудит-хук MCP-скриптов; сам хук и его побочные чтения не удаляются."
+}
